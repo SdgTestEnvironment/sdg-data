@@ -17,8 +17,8 @@ Indicator,Disaggregations,Number of disaggregations
 #11-4-1,time series,1
 #11-5-1,cause of death,1
 #11-6-2,level of fine particulate matter,1
-#11-7-2,"age group, sex, type of harassment",3
-#11-c-1,"type of official development assistance, type of financial flow, sector",3
+#11-7-2,"type of harassment, age group, sex",3
+#11-c-1,"type of official development assistance, sector, type of financial flow",3
 #12-3-1,food chain stage,1
 #12-4-1,type of obligation,1
 #12-4-2,type of waste treatment,1
@@ -67,7 +67,7 @@ Indicator,Disaggregations,Number of disaggregations
 #2-2-2,"sex, type of malnutrition",2
 #2-2-3,age group,1
 #2-3-1,economic activity,1
-#2-4-1,"land, data source, score",3
+#2-4-1,"land, score",2
 #2-5-2,"type of classification, level of risk of extinction",2
 #2-a-2,"type of official development assistance, type of financial flow",2
 #3-2-1,"age group, sex",2
@@ -114,11 +114,11 @@ Indicator,Disaggregations,Number of disaggregations
 #7-a-1,"type of official development assistance, type of financial flow",2
 #8-10-1,physical access to banking services,1
 #8-10-2,type of account,1
-#8-5-1,"age group, sex, occupation, land",4
+#8-5-1,"age group, sex, land, occupation",4
 #8-5-2,"age group, sex",2
 #8-6-1,sex,1
 #8-7-1,"age group, sex",2
-#8-8-1,"sex, economic activity, timeseries",3
+#8-8-1,"sex, timeseries, economic activity",3
 #8-9-2,economic activity,1
 #8-a-1,type of official development assistance,1
 #9-1-2,mode of transport,1
