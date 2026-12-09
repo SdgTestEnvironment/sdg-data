@@ -36,7 +36,7 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2012,bavaria,code09,r,,,97.4
 2013,bavaria,code09,r,,,98.1
 2014,bavaria,code09,r,,,94.0
-2015,bavaria,code09,r,,,94.6
+2015,bavaria,code09,r,,,94.469
 2016,bavaria,code09,,,,96.7
 2017,bavaria,code09,,,,96.3
 2018,bavaria,code09,r,,,95.0
@@ -48,14 +48,14 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2024,bavaria,code09,…,,,
 2025,bavaria,code09,…,,,
 2010,berlin,code11,,,,19.8
-2011,berlin,code11,,,,17.5
+2011,berlin,code11,,,,17.462
 2012,berlin,code11,,,,17.6
 2013,berlin,code11,,,,18.1
 2014,berlin,code11,,,,17.2
 2015,berlin,code11,,,,16.6
 2016,berlin,code11,,,,16.9
 2017,berlin,code11,,,,16.7
-2018,berlin,code11,,,,15.5
+2018,berlin,code11,,,,15.473
 2019,berlin,code11,r,,,14.3
 2020,berlin,code11,,,,13.6
 2021,berlin,code11,,,,14.3
@@ -116,7 +116,7 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2012,hesse,code06,,,,41.7
 2013,hesse,code06,,,,41.4
 2014,hesse,code06,,,,38.7
-2015,hesse,code06,,,,40.5
+2015,hesse,code06,,,,40.462
 2016,hesse,code06,,,,41.7
 2017,hesse,code06,r,,,40.8
 2018,hesse,code06,r,,,38.7
@@ -145,7 +145,7 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2025,mecklenburg western pomerania,code13,…,,,
 2010,lower saxony,code03,r,,,85.6
 2011,lower saxony,code03,r,,,84.8
-2012,lower saxony,code03,r,,,82.5
+2012,lower saxony,code03,r,,,82.49
 2013,lower saxony,code03,r,,,83.3
 2014,lower saxony,code03,r,,,84.7
 2015,lower saxony,code03,r,,,84.2
@@ -235,8 +235,8 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2019,saxony-anhalt,code15,r,,,31.0
 2020,saxony-anhalt,code15,,,,29.1
 2021,saxony-anhalt,code15,,,,30.9
-2022,saxony-anhalt,code15,,,,26.3
-2023,saxony-anhalt,code15,…,,,
+2022,saxony-anhalt,code15,,,,28.2
+2023,saxony-anhalt,code15,,,,26.255
 2024,saxony-anhalt,code15,…,,,
 2025,saxony-anhalt,code15,…,,,
 2010,schleswig-holstein,code01,r,,,27.4
@@ -250,7 +250,7 @@ Year,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2018,schleswig-holstein,code01,r,,,25.3
 2019,schleswig-holstein,code01,r,,,24.1
 2020,schleswig-holstein,code01,r,,,23.5
-2021,schleswig-holstein,code01,,,,23.5
+2021,schleswig-holstein,code01,,,,23.456
 2022,schleswig-holstein,code01,r,,,22.9
 2023,schleswig-holstein,code01,,,,21.8
 2024,schleswig-holstein,code01,…,,,

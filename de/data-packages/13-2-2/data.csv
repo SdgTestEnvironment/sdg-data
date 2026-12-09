@@ -36,7 +36,7 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2012,Bayern,code09,r,,,97.4
 2013,Bayern,code09,r,,,98.1
 2014,Bayern,code09,r,,,94.0
-2015,Bayern,code09,r,,,94.6
+2015,Bayern,code09,r,,,94.469
 2016,Bayern,code09,,,,96.7
 2017,Bayern,code09,,,,96.3
 2018,Bayern,code09,r,,,95.0
@@ -48,14 +48,14 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2024,Bayern,code09,…,,,
 2025,Bayern,code09,…,,,
 2010,Berlin,code11,,,,19.8
-2011,Berlin,code11,,,,17.5
+2011,Berlin,code11,,,,17.462
 2012,Berlin,code11,,,,17.6
 2013,Berlin,code11,,,,18.1
 2014,Berlin,code11,,,,17.2
 2015,Berlin,code11,,,,16.6
 2016,Berlin,code11,,,,16.9
 2017,Berlin,code11,,,,16.7
-2018,Berlin,code11,,,,15.5
+2018,Berlin,code11,,,,15.473
 2019,Berlin,code11,r,,,14.3
 2020,Berlin,code11,,,,13.6
 2021,Berlin,code11,,,,14.3
@@ -116,7 +116,7 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2012,Hessen,code06,,,,41.7
 2013,Hessen,code06,,,,41.4
 2014,Hessen,code06,,,,38.7
-2015,Hessen,code06,,,,40.5
+2015,Hessen,code06,,,,40.462
 2016,Hessen,code06,,,,41.7
 2017,Hessen,code06,r,,,40.8
 2018,Hessen,code06,r,,,38.7
@@ -145,7 +145,7 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2025,Mecklenburg-Vorpommern,code13,…,,,
 2010,Niedersachsen,code03,r,,,85.6
 2011,Niedersachsen,code03,r,,,84.8
-2012,Niedersachsen,code03,r,,,82.5
+2012,Niedersachsen,code03,r,,,82.49
 2013,Niedersachsen,code03,r,,,83.3
 2014,Niedersachsen,code03,r,,,84.7
 2015,Niedersachsen,code03,r,,,84.2
@@ -235,8 +235,8 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2019,Sachsen-Anhalt,code15,r,,,31.0
 2020,Sachsen-Anhalt,code15,,,,29.1
 2021,Sachsen-Anhalt,code15,,,,30.9
-2022,Sachsen-Anhalt,code15,,,,26.3
-2023,Sachsen-Anhalt,code15,…,,,
+2022,Sachsen-Anhalt,code15,,,,28.2
+2023,Sachsen-Anhalt,code15,,,,26.255
 2024,Sachsen-Anhalt,code15,…,,,
 2025,Sachsen-Anhalt,code15,…,,,
 2010,Schleswig-Holstein,code01,r,,,27.4
@@ -250,7 +250,7 @@ Year,Bundesland,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2018,Schleswig-Holstein,code01,r,,,25.3
 2019,Schleswig-Holstein,code01,r,,,24.1
 2020,Schleswig-Holstein,code01,r,,,23.5
-2021,Schleswig-Holstein,code01,,,,23.5
+2021,Schleswig-Holstein,code01,,,,23.456
 2022,Schleswig-Holstein,code01,r,,,22.9
 2023,Schleswig-Holstein,code01,,,,21.8
 2024,Schleswig-Holstein,code01,…,,,

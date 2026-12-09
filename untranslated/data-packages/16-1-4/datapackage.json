@@ -15,6 +15,17 @@
             "type": "integer"
           },
           {
+            "name": "time of day",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "after dark",
+                "during the day",
+                ""
+              ]
+            }
+          },
+          {
             "name": "sex",
             "type": "string",
             "constraints": {
@@ -88,8 +99,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "feeling of (in)security of the population in its neighbourhood (after dark)",
-                "feeling of (in)security of the population in its neighbourhood (during the day)",
+                "feeling of (in)security of the population in its neighbourhood",
                 "population not living in an area with crime, violence or vandalism",
                 ""
               ]
