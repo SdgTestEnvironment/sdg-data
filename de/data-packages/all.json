@@ -8475,7 +8475,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "feeling of (in)security of the population in its neighbourhood",
+                "(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung",
                 "Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt",
                 ""
               ]
