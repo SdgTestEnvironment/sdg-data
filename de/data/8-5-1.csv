@@ -878,435 +878,452 @@ Year,Units,Altersklasse,Beruf,Geschlecht,Bundesland,GeoCode,COMMENT_OBS_0,COMMEN
 2020,EUR pro Stunde,,Hilfsarbeitskräfte,Männlich,,,.,,,Durchschnittlicher Stundenverdienst von Beschäftigten,
 2021,EUR pro Stunde,,Hilfsarbeitskräfte,Männlich,,,.,,,Durchschnittlicher Stundenverdienst von Beschäftigten,
 2022,EUR pro Stunde,,Hilfsarbeitskräfte,Männlich,,,,,,Durchschnittlicher Stundenverdienst von Beschäftigten,14.61
-2010,Prozent,,,,,,,,,Verdienstabstand,22.0
-2011,Prozent,,,,,,,,,Verdienstabstand,22.0
-2012,Prozent,,,,,,,,,Verdienstabstand,23.0
-2013,Prozent,,,,,,,,,Verdienstabstand,22.0
-2014,Prozent,,,,,,,,,Verdienstabstand,22.0
-2015,Prozent,,,,,,,,,Verdienstabstand,22.0
-2016,Prozent,,,,,,,,,Verdienstabstand,21.0
-2017,Prozent,,,,,,,,,Verdienstabstand,20.0
-2018,Prozent,,,,,,,,,Verdienstabstand,20.0
-2019,Prozent,,,,,,,,,Verdienstabstand,19.0
-2020,Prozent,,,,,,,,,Verdienstabstand,18.0
-2021,Prozent,,,,,,,,,Verdienstabstand,18.0
-2022,Prozent,,,,,,|,,,Verdienstabstand,18.0
-2023,Prozent,,,,,,,,,Verdienstabstand,18.0
-2024,Prozent,,,,,,,,,Verdienstabstand,16.0
-2025,Prozent,,,,,,,,,Verdienstabstand,16.0
-2010,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2011,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2012,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2013,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2014,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,6.0
-2015,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2016,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2017,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2018,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,6.0
-2019,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2020,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2021,Prozent,24 Jahre und jünger,,,,,.,,,Verdienstabstand,
-2022,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,1.0
-2023,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,2.0
-2024,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,0.0
-2025,Prozent,24 Jahre und jünger,,,,,,,,Verdienstabstand,1.0
-2010,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,9.0
-2015,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,8.0
-2019,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,25 bis unter 30 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,5.0
-2023,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,6.0
-2024,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,3.0
-2025,Prozent,25 bis unter 30 Jahre,,,,,,,,Verdienstabstand,4.0
-2010,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,13.0
-2015,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,10.0
-2019,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,30 bis unter 35 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,10.0
-2023,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,10.0
-2024,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,8.0
-2025,Prozent,30 bis unter 35 Jahre,,,,,,,,Verdienstabstand,8.0
-2010,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,19.0
-2015,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,16.0
-2019,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,35 bis unter 40 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,15.0
-2023,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,15.0
-2024,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,13.0
-2025,Prozent,35 bis unter 40 Jahre,,,,,,,,Verdienstabstand,13.0
-2010,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,24.0
-2015,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,21.0
-2019,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,40 bis unter 45 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,18.0
-2023,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,18.0
-2024,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,16.0
-2025,Prozent,40 bis unter 45 Jahre,,,,,,,,Verdienstabstand,16.0
-2010,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,28.0
-2015,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,24.0
-2019,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,45 bis unter 50 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,22.0
-2023,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,21.0
-2024,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,19.0
-2025,Prozent,45 bis unter 50 Jahre,,,,,,,,Verdienstabstand,19.0
-2010,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,28.0
-2015,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,27.0
-2019,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,50 bis unter 55 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,25.0
-2023,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,24.0
-2024,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,22.0
-2025,Prozent,50 bis unter 55 Jahre,,,,,,,,Verdienstabstand,22.0
-2010,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,28.0
-2015,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,28.0
-2019,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,55 bis unter 60 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,27.0
-2023,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,26.0
-2024,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,25.0
-2025,Prozent,55 bis unter 60 Jahre,,,,,,,,Verdienstabstand,25.0
-2010,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2011,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2012,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2013,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2014,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,27.0
-2015,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2016,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2017,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2018,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,26.0
-2019,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2020,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2021,Prozent,60 bis unter 65 Jahre,,,,,.,,,Verdienstabstand,
-2022,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,25.0
-2023,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,26.0
-2024,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,25.0
-2025,Prozent,60 bis unter 65 Jahre,,,,,,,,Verdienstabstand,25.0
-2010,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2011,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2012,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2013,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2014,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,15.0
-2015,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2016,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2017,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2018,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,17.0
-2019,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2020,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2021,Prozent,65 Jahre und älter,,,,,.,,,Verdienstabstand,
-2022,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,9.0
-2023,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,9.0
-2024,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,7.0
-2025,Prozent,65 Jahre und älter,,,,,,,,Verdienstabstand,11.0
-2010,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,27.0
-2011,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,27.0
-2012,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,27.0
-2013,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,27.0
-2014,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,27.0
-2015,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,26.0
-2016,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,26.0
-2017,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,25.0
-2018,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,24.0
-2019,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,23.0
-2020,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,23.0
-2021,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,22.0
-2022,Prozent,,,,Baden-Württemberg,code08,|,,,Verdienstabstand,23.0
-2023,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,22.0
-2024,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,19.0
-2025,Prozent,,,,Baden-Württemberg,code08,,,,Verdienstabstand,20.0
-2010,Prozent,,,,Bayern,code09,,,,Verdienstabstand,26.0
-2011,Prozent,,,,Bayern,code09,,,,Verdienstabstand,25.0
-2012,Prozent,,,,Bayern,code09,,,,Verdienstabstand,25.0
-2013,Prozent,,,,Bayern,code09,,,,Verdienstabstand,25.0
-2014,Prozent,,,,Bayern,code09,,,,Verdienstabstand,25.0
-2015,Prozent,,,,Bayern,code09,,,,Verdienstabstand,24.0
-2016,Prozent,,,,Bayern,code09,,,,Verdienstabstand,24.0
-2017,Prozent,,,,Bayern,code09,,,,Verdienstabstand,24.0
-2018,Prozent,,,,Bayern,code09,,,,Verdienstabstand,24.0
-2019,Prozent,,,,Bayern,code09,,,,Verdienstabstand,23.0
-2020,Prozent,,,,Bayern,code09,,,,Verdienstabstand,22.0
-2021,Prozent,,,,Bayern,code09,,,,Verdienstabstand,21.0
-2022,Prozent,,,,Bayern,code09,|,,,Verdienstabstand,21.0
-2023,Prozent,,,,Bayern,code09,,,,Verdienstabstand,21.0
-2024,Prozent,,,,Bayern,code09,,,,Verdienstabstand,18.0
-2025,Prozent,,,,Bayern,code09,,,,Verdienstabstand,19.0
-2010,Prozent,,,,Berlin,code11,,,,Verdienstabstand,14.0
-2011,Prozent,,,,Berlin,code11,,,,Verdienstabstand,15.0
-2012,Prozent,,,,Berlin,code11,,,,Verdienstabstand,15.0
-2013,Prozent,,,,Berlin,code11,,,,Verdienstabstand,14.0
-2014,Prozent,,,,Berlin,code11,,,,Verdienstabstand,14.0
-2015,Prozent,,,,Berlin,code11,,,,Verdienstabstand,14.0
-2016,Prozent,,,,Berlin,code11,,,,Verdienstabstand,12.0
-2017,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2018,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2019,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2020,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2021,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2022,Prozent,,,,Berlin,code11,|,,,Verdienstabstand,10.0
-2023,Prozent,,,,Berlin,code11,,,,Verdienstabstand,11.0
-2024,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2025,Prozent,,,,Berlin,code11,,,,Verdienstabstand,10.0
-2010,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,7.0
-2011,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,6.0
-2012,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,7.0
-2013,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,5.0
-2014,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,7.0
-2015,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,5.0
-2016,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,6.0
-2017,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,6.0
-2018,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,6.0
-2019,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,7.0
-2020,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,6.0
-2021,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,5.0
-2022,Prozent,,,,Brandenburg,code12,|,,,Verdienstabstand,6.0
-2023,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,4.0
-2024,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,2.0
-2025,Prozent,,,,Brandenburg,code12,,,,Verdienstabstand,4.0
-2010,Prozent,,,,Bremen,code04,,,,Verdienstabstand,24.0
-2011,Prozent,,,,Bremen,code04,,,,Verdienstabstand,24.0
-2012,Prozent,,,,Bremen,code04,,,,Verdienstabstand,27.0
-2013,Prozent,,,,Bremen,code04,,,,Verdienstabstand,25.0
-2014,Prozent,,,,Bremen,code04,,,,Verdienstabstand,25.0
-2015,Prozent,,,,Bremen,code04,,,,Verdienstabstand,25.0
-2016,Prozent,,,,Bremen,code04,,,,Verdienstabstand,24.0
-2017,Prozent,,,,Bremen,code04,,,,Verdienstabstand,24.0
-2018,Prozent,,,,Bremen,code04,,,,Verdienstabstand,23.0
-2019,Prozent,,,,Bremen,code04,,,,Verdienstabstand,25.0
-2020,Prozent,,,,Bremen,code04,,,,Verdienstabstand,22.0
-2021,Prozent,,,,Bremen,code04,,,,Verdienstabstand,22.0
-2022,Prozent,,,,Bremen,code04,|,,,Verdienstabstand,20.0
-2023,Prozent,,,,Bremen,code04,,,,Verdienstabstand,19.0
-2024,Prozent,,,,Bremen,code04,,,,Verdienstabstand,17.0
-2025,Prozent,,,,Bremen,code04,,,,Verdienstabstand,14.0
-2010,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,23.0
-2011,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,22.0
-2012,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,24.0
-2013,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,23.0
-2014,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,22.0
-2015,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,22.0
-2016,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2017,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2018,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2019,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2020,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2021,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,21.0
-2022,Prozent,,,,Hamburg,code02,|,,,Verdienstabstand,18.0
-2023,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,18.0
-2024,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,18.0
-2025,Prozent,,,,Hamburg,code02,,,,Verdienstabstand,17.0
-2010,Prozent,,,,Hessen,code06,,,,Verdienstabstand,25.0
-2011,Prozent,,,,Hessen,code06,,,,Verdienstabstand,25.0
-2012,Prozent,,,,Hessen,code06,,,,Verdienstabstand,24.0
-2013,Prozent,,,,Hessen,code06,,,,Verdienstabstand,23.0
-2014,Prozent,,,,Hessen,code06,,,,Verdienstabstand,24.0
-2015,Prozent,,,,Hessen,code06,,,,Verdienstabstand,23.0
-2016,Prozent,,,,Hessen,code06,,,,Verdienstabstand,22.0
-2017,Prozent,,,,Hessen,code06,,,,Verdienstabstand,22.0
-2018,Prozent,,,,Hessen,code06,,,,Verdienstabstand,21.0
-2019,Prozent,,,,Hessen,code06,,,,Verdienstabstand,19.0
-2020,Prozent,,,,Hessen,code06,,,,Verdienstabstand,18.0
-2021,Prozent,,,,Hessen,code06,,,,Verdienstabstand,18.0
-2022,Prozent,,,,Hessen,code06,|,,,Verdienstabstand,21.0
-2023,Prozent,,,,Hessen,code06,,,,Verdienstabstand,20.0
-2024,Prozent,,,,Hessen,code06,,,,Verdienstabstand,19.0
-2025,Prozent,,,,Hessen,code06,,,,Verdienstabstand,19.0
-2010,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,4.0
-2011,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2012,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,7.0
-2013,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2014,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,8.0
-2015,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,7.0
-2016,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2017,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2018,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2019,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2020,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,6.0
-2021,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,5.0
-2022,Prozent,,,,Mecklenburg-Vorpommern,code13,|,,,Verdienstabstand,6.0
-2023,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,7.0
-2024,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,7.0
-2025,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Verdienstabstand,4.0
-2010,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,22.0
-2011,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,22.0
-2012,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,21.0
-2013,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,20.0
-2014,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,22.0
-2015,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,22.0
-2016,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,21.0
-2017,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,21.0
-2018,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,21.0
-2019,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,21.0
-2020,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,19.0
-2021,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,19.0
-2022,Prozent,,,,Niedersachsen,code03,|,,,Verdienstabstand,18.0
-2023,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,18.0
-2024,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,15.0
-2025,Prozent,,,,Niedersachsen,code03,,,,Verdienstabstand,16.0
-2010,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,23.0
-2011,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,23.0
-2012,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,24.0
-2013,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,23.0
-2014,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,23.0
-2015,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,23.0
-2016,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,22.0
-2017,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,21.0
-2018,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,20.0
-2019,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,19.0
-2020,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,18.0
-2021,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,17.0
-2022,Prozent,,,,Nordrhein-Westfalen,code05,|,,,Verdienstabstand,17.0
-2023,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,17.0
-2024,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,16.0
-2025,Prozent,,,,Nordrhein-Westfalen,code05,,,,Verdienstabstand,15.0
-2010,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,22.0
-2011,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,22.0
-2012,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,22.0
-2013,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,22.0
-2014,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,21.0
-2015,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,20.0
-2016,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,20.0
-2017,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,19.0
-2018,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,18.0
-2019,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,17.0
-2020,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,15.0
-2021,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,15.0
-2022,Prozent,,,,Rheinland-Pfalz,code07,|,,,Verdienstabstand,15.0
-2023,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,15.0
-2024,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,14.0
-2025,Prozent,,,,Rheinland-Pfalz,code07,,,,Verdienstabstand,14.0
-2010,Prozent,,,,Saarland,code10,,,,Verdienstabstand,25.0
-2011,Prozent,,,,Saarland,code10,,,,Verdienstabstand,25.0
-2012,Prozent,,,,Saarland,code10,,,,Verdienstabstand,25.0
-2013,Prozent,,,,Saarland,code10,,,,Verdienstabstand,24.0
-2014,Prozent,,,,Saarland,code10,,,,Verdienstabstand,23.0
-2015,Prozent,,,,Saarland,code10,,,,Verdienstabstand,24.0
-2016,Prozent,,,,Saarland,code10,,,,Verdienstabstand,24.0
-2017,Prozent,,,,Saarland,code10,,,,Verdienstabstand,24.0
-2018,Prozent,,,,Saarland,code10,,,,Verdienstabstand,23.0
-2019,Prozent,,,,Saarland,code10,,,,Verdienstabstand,22.0
-2020,Prozent,,,,Saarland,code10,,,,Verdienstabstand,20.0
-2021,Prozent,,,,Saarland,code10,,,,Verdienstabstand,20.0
-2022,Prozent,,,,Saarland,code10,|,,,Verdienstabstand,18.0
-2023,Prozent,,,,Saarland,code10,,,,Verdienstabstand,18.0
-2024,Prozent,,,,Saarland,code10,,,,Verdienstabstand,16.0
-2025,Prozent,,,,Saarland,code10,,,,Verdienstabstand,16.0
-2010,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,9.0
-2011,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,10.0
-2012,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,11.0
-2013,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,11.0
-2014,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,11.0
-2015,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,11.0
-2016,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,10.0
-2017,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,9.0
-2018,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,8.0
-2019,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,7.0
-2020,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,7.0
-2021,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,6.0
-2022,Prozent,,,,Sachsen,code14,|,,,Verdienstabstand,8.0
-2023,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,9.0
-2024,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,7.0
-2025,Prozent,,,,Sachsen,code14,,,,Verdienstabstand,6.0
-2010,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2011,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,5.0
-2012,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,5.0
-2013,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2014,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,5.0
-2015,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2016,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2017,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,6.0
-2018,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,8.0
-2019,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,7.0
-2020,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,8.0
-2021,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,7.0
-2022,Prozent,,,,Sachsen-Anhalt,code15,|,,,Verdienstabstand,6.0
-2023,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,5.0
-2024,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2025,Prozent,,,,Sachsen-Anhalt,code15,,,,Verdienstabstand,4.0
-2010,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,18.0
-2011,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,17.0
-2012,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,18.0
-2013,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,18.0
-2014,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,17.0
-2015,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,16.0
-2016,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,16.0
-2017,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,14.0
-2018,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,14.0
-2019,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,13.0
-2020,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,13.0
-2021,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,12.0
-2022,Prozent,,,,Schleswig-Holstein,code01,|,,,Verdienstabstand,12.0
-2023,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,12.0
-2024,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,11.0
-2025,Prozent,,,,Schleswig-Holstein,code01,,,,Verdienstabstand,12.0
-2010,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,6.0
-2011,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,7.0
-2012,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,8.0
-2013,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,9.0
-2014,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,8.0
-2015,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,9.0
-2016,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,7.0
-2017,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,6.0
-2018,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,6.0
-2019,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,6.0
-2020,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,5.0
-2021,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,5.0
-2022,Prozent,,,,Thüringen,code16,|,,,Verdienstabstand,7.0
-2023,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,7.0
-2024,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,6.0
-2025,Prozent,,,,Thüringen,code16,,,,Verdienstabstand,5.0
+2010,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2011,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2012,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,23.0
+2013,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2014,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2015,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2016,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,21.0
+2017,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,20.0
+2018,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,20.0
+2019,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,19.0
+2020,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,18.0
+2021,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,18.0
+2022,Prozent,,,,,,|,,,Unbereinigter Gender Pay Gap,18.0
+2023,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,18.0
+2024,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,16.0
+2025,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,16.0
+2026,Prozent,,,,,,,,,Unbereinigter Gender Pay Gap,15.0
+2010,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,6.0
+2015,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,6.0
+2019,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,24 Jahre und jünger,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,1.0
+2023,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,2.0
+2024,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,0.0
+2025,Prozent,24 Jahre und jünger,,,,,,,,Unbereinigter Gender Pay Gap,1.0
+2010,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,9.0
+2015,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,8.0
+2019,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,25 bis unter 30 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,5.0
+2023,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,6.0
+2024,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,3.0
+2025,Prozent,25 bis unter 30 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,4.0
+2010,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,13.0
+2015,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,10.0
+2019,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,30 bis unter 35 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,10.0
+2023,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,10.0
+2024,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,8.0
+2025,Prozent,30 bis unter 35 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,8.0
+2010,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,19.0
+2015,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,16.0
+2019,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,35 bis unter 40 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,15.0
+2023,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,15.0
+2024,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,13.0
+2025,Prozent,35 bis unter 40 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,13.0
+2010,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,24.0
+2015,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,21.0
+2019,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,40 bis unter 45 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,18.0
+2023,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,18.0
+2024,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,16.0
+2025,Prozent,40 bis unter 45 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,16.0
+2010,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,28.0
+2015,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,24.0
+2019,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,45 bis unter 50 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2023,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,21.0
+2024,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,19.0
+2025,Prozent,45 bis unter 50 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,19.0
+2010,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,28.0
+2015,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,27.0
+2019,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,50 bis unter 55 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2023,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,24.0
+2024,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2025,Prozent,50 bis unter 55 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,22.0
+2010,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,28.0
+2015,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,28.0
+2019,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,55 bis unter 60 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,27.0
+2023,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,26.0
+2024,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2025,Prozent,55 bis unter 60 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2010,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,27.0
+2015,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,26.0
+2019,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,60 bis unter 65 Jahre,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2023,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,26.0
+2024,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2025,Prozent,60 bis unter 65 Jahre,,,,,,,,Unbereinigter Gender Pay Gap,25.0
+2010,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2011,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2012,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2013,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2014,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,15.0
+2015,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2016,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2017,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2018,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,17.0
+2019,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2020,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2021,Prozent,65 Jahre und älter,,,,,.,,,Unbereinigter Gender Pay Gap,
+2022,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,9.0
+2023,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,9.0
+2024,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,7.0
+2025,Prozent,65 Jahre und älter,,,,,,,,Unbereinigter Gender Pay Gap,11.0
+2010,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,27.0
+2011,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,27.0
+2012,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,27.0
+2013,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,27.0
+2014,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,27.0
+2015,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,26.0
+2016,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,26.0
+2017,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,25.0
+2018,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,24.0
+2019,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,23.0
+2020,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,23.0
+2021,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,22.0
+2022,Prozent,,,,Baden-Württemberg,code08,|,,,Unbereinigter Gender Pay Gap,23.0
+2023,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,22.0
+2024,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,19.0
+2025,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,20.0
+2026,Prozent,,,,Baden-Württemberg,code08,,,,Unbereinigter Gender Pay Gap,19.0
+2010,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,26.0
+2011,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,25.0
+2012,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,25.0
+2013,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,25.0
+2014,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,25.0
+2015,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,24.0
+2016,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,24.0
+2017,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,24.0
+2018,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,24.0
+2019,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,23.0
+2020,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,22.0
+2021,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,21.0
+2022,Prozent,,,,Bayern,code09,|,,,Unbereinigter Gender Pay Gap,21.0
+2023,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,21.0
+2024,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,18.0
+2025,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,19.0
+2026,Prozent,,,,Bayern,code09,,,,Unbereinigter Gender Pay Gap,17.0
+2010,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,14.0
+2011,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,15.0
+2012,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,15.0
+2013,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,14.0
+2014,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,14.0
+2015,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,14.0
+2016,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,12.0
+2017,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2018,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2019,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2020,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2021,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2022,Prozent,,,,Berlin,code11,|,,,Unbereinigter Gender Pay Gap,10.0
+2023,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,11.0
+2024,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2025,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2026,Prozent,,,,Berlin,code11,,,,Unbereinigter Gender Pay Gap,10.0
+2010,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,7.0
+2011,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,6.0
+2012,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,7.0
+2013,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,5.0
+2014,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,7.0
+2015,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,5.0
+2016,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,6.0
+2017,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,6.0
+2018,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,6.0
+2019,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,7.0
+2020,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,6.0
+2021,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,5.0
+2022,Prozent,,,,Brandenburg,code12,|,,,Unbereinigter Gender Pay Gap,6.0
+2023,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,4.0
+2024,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,2.0
+2025,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,4.0
+2026,Prozent,,,,Brandenburg,code12,,,,Unbereinigter Gender Pay Gap,5.0
+2010,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,24.0
+2011,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,24.0
+2012,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,27.0
+2013,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,25.0
+2014,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,25.0
+2015,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,25.0
+2016,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,24.0
+2017,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,24.0
+2018,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,23.0
+2019,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,25.0
+2020,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,22.0
+2021,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,22.0
+2022,Prozent,,,,Bremen,code04,|,,,Unbereinigter Gender Pay Gap,20.0
+2023,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,19.0
+2024,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,17.0
+2025,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,14.0
+2026,Prozent,,,,Bremen,code04,,,,Unbereinigter Gender Pay Gap,15.0
+2010,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,23.0
+2011,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,22.0
+2012,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,24.0
+2013,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,23.0
+2014,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,22.0
+2015,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,22.0
+2016,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2017,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2018,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2019,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2020,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2021,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,21.0
+2022,Prozent,,,,Hamburg,code02,|,,,Unbereinigter Gender Pay Gap,18.0
+2023,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,18.0
+2024,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,18.0
+2025,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,17.0
+2026,Prozent,,,,Hamburg,code02,,,,Unbereinigter Gender Pay Gap,14.0
+2010,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,25.0
+2011,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,25.0
+2012,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,24.0
+2013,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,23.0
+2014,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,24.0
+2015,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,23.0
+2016,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,22.0
+2017,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,22.0
+2018,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,21.0
+2019,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,19.0
+2020,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,18.0
+2021,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,18.0
+2022,Prozent,,,,Hessen,code06,|,,,Unbereinigter Gender Pay Gap,21.0
+2023,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,20.0
+2024,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,19.0
+2025,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,19.0
+2026,Prozent,,,,Hessen,code06,,,,Unbereinigter Gender Pay Gap,16.0
+2010,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,4.0
+2011,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2012,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,7.0
+2013,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2014,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,8.0
+2015,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,7.0
+2016,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2017,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2018,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2019,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2020,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,6.0
+2021,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,5.0
+2022,Prozent,,,,Mecklenburg-Vorpommern,code13,|,,,Unbereinigter Gender Pay Gap,6.0
+2023,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,7.0
+2024,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,7.0
+2025,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,4.0
+2026,Prozent,,,,Mecklenburg-Vorpommern,code13,,,,Unbereinigter Gender Pay Gap,5.0
+2010,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,22.0
+2011,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,22.0
+2012,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,21.0
+2013,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,20.0
+2014,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,22.0
+2015,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,22.0
+2016,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,21.0
+2017,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,21.0
+2018,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,21.0
+2019,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,21.0
+2020,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,19.0
+2021,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,19.0
+2022,Prozent,,,,Niedersachsen,code03,|,,,Unbereinigter Gender Pay Gap,18.0
+2023,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,18.0
+2024,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,15.0
+2025,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,16.0
+2026,Prozent,,,,Niedersachsen,code03,,,,Unbereinigter Gender Pay Gap,14.0
+2010,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,23.0
+2011,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,23.0
+2012,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,24.0
+2013,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,23.0
+2014,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,23.0
+2015,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,23.0
+2016,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,22.0
+2017,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,21.0
+2018,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,20.0
+2019,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,19.0
+2020,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,18.0
+2021,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,17.0
+2022,Prozent,,,,Nordrhein-Westfalen,code05,|,,,Unbereinigter Gender Pay Gap,17.0
+2023,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,17.0
+2024,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,16.0
+2025,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,15.0
+2026,Prozent,,,,Nordrhein-Westfalen,code05,,,,Unbereinigter Gender Pay Gap,15.0
+2010,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,22.0
+2011,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,22.0
+2012,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,22.0
+2013,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,22.0
+2014,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,21.0
+2015,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,20.0
+2016,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,20.0
+2017,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,19.0
+2018,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,18.0
+2019,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,17.0
+2020,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,15.0
+2021,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,15.0
+2022,Prozent,,,,Rheinland-Pfalz,code07,|,,,Unbereinigter Gender Pay Gap,15.0
+2023,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,15.0
+2024,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,14.0
+2025,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,14.0
+2026,Prozent,,,,Rheinland-Pfalz,code07,,,,Unbereinigter Gender Pay Gap,14.0
+2010,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,25.0
+2011,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,25.0
+2012,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,25.0
+2013,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,24.0
+2014,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,23.0
+2015,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,24.0
+2016,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,24.0
+2017,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,24.0
+2018,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,23.0
+2019,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,22.0
+2020,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,20.0
+2021,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,20.0
+2022,Prozent,,,,Saarland,code10,|,,,Unbereinigter Gender Pay Gap,18.0
+2023,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,18.0
+2024,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,16.0
+2025,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,16.0
+2026,Prozent,,,,Saarland,code10,,,,Unbereinigter Gender Pay Gap,14.0
+2010,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,9.0
+2011,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,10.0
+2012,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,11.0
+2013,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,11.0
+2014,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,11.0
+2015,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,11.0
+2016,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,10.0
+2017,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,9.0
+2018,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,8.0
+2019,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,7.0
+2020,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,7.0
+2021,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,6.0
+2022,Prozent,,,,Sachsen,code14,|,,,Unbereinigter Gender Pay Gap,8.0
+2023,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,9.0
+2024,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,7.0
+2025,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,6.0
+2026,Prozent,,,,Sachsen,code14,,,,Unbereinigter Gender Pay Gap,6.0
+2010,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2011,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,5.0
+2012,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,5.0
+2013,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2014,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,5.0
+2015,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2016,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2017,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,6.0
+2018,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,8.0
+2019,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,7.0
+2020,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,8.0
+2021,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,7.0
+2022,Prozent,,,,Sachsen-Anhalt,code15,|,,,Unbereinigter Gender Pay Gap,6.0
+2023,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,5.0
+2024,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2025,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,4.0
+2026,Prozent,,,,Sachsen-Anhalt,code15,,,,Unbereinigter Gender Pay Gap,5.0
+2010,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,18.0
+2011,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,17.0
+2012,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,18.0
+2013,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,18.0
+2014,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,17.0
+2015,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,16.0
+2016,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,16.0
+2017,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,14.0
+2018,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,14.0
+2019,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,13.0
+2020,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,13.0
+2021,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,12.0
+2022,Prozent,,,,Schleswig-Holstein,code01,|,,,Unbereinigter Gender Pay Gap,12.0
+2023,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,12.0
+2024,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,11.0
+2025,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,12.0
+2026,Prozent,,,,Schleswig-Holstein,code01,,,,Unbereinigter Gender Pay Gap,12.0
+2010,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,6.0
+2011,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,7.0
+2012,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,8.0
+2013,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,9.0
+2014,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,8.0
+2015,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,9.0
+2016,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,7.0
+2017,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,6.0
+2018,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,6.0
+2019,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,6.0
+2020,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,5.0
+2021,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,5.0
+2022,Prozent,,,,Thüringen,code16,|,,,Unbereinigter Gender Pay Gap,7.0
+2023,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,7.0
+2024,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,6.0
+2025,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,5.0
+2026,Prozent,,,,Thüringen,code16,,,,Unbereinigter Gender Pay Gap,5.0

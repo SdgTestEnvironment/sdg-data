@@ -15,12 +15,12 @@
             "type": "integer"
           },
           {
-            "name": "timeseries",
+            "name": "treaty status and implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "score for the implementation of unclos and ist two implementing agreements",
-                "score for the ratification of and accession to unclos and ist two implementing agreements",
+                "ratification and accession",
+                "implementation",
                 ""
               ]
             }

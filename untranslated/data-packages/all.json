@@ -2165,7 +2165,7 @@
             "constraints": {
               "enum": [
                 "average hourly earnings of employees",
-                "gender pay gap",
+                "unadjusted gender pay gap",
                 ""
               ]
             }
@@ -2634,9 +2634,9 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "health",
+                "health service",
                 "education",
-                "social protection",
+                "social security",
                 ""
               ]
             }
@@ -12190,12 +12190,12 @@
             "type": "integer"
           },
           {
-            "name": "timeseries",
+            "name": "treaty status and implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "score for the implementation of unclos and ist two implementing agreements",
-                "score for the ratification of and accession to unclos and ist two implementing agreements",
+                "ratification and accession",
+                "implementation",
                 ""
               ]
             }

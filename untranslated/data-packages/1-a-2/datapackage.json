@@ -19,9 +19,9 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "health",
+                "health service",
                 "education",
-                "social protection",
+                "social security",
                 ""
               ]
             }

@@ -137,7 +137,7 @@
             "constraints": {
               "enum": [
                 "average hourly earnings of employees",
-                "gender pay gap",
+                "unadjusted gender pay gap",
                 ""
               ]
             }

@@ -2363,7 +2363,7 @@
             "constraints": {
               "enum": [
                 "Durchschnittlicher Stundenverdienst von Beschäftigten",
-                "Verdienstabstand",
+                "Unbereinigter Gender Pay Gap",
                 ""
               ]
             },
@@ -2876,8 +2876,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Gesundheit",
-                "Bildung",
+                "Gesundheitswesen",
+                "Bildungswesen",
                 "Soziale Sicherung",
                 ""
               ]
@@ -13342,16 +13342,16 @@
             "title": "Jahr"
           },
           {
-            "name": "timeseries",
+            "name": "treaty status and implementation",
             "type": "string",
             "constraints": {
               "enum": [
-                "Punktzahl der Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen",
-                "Punktzahl für die Ratifikation und den Beitritt zu dem Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen",
+                "Ratifizierung und Beitritt",
+                "Ratifizierung und Beitritt",
                 ""
               ]
             },
-            "title": "Zeitreihe"
+            "title": "Vertragsstatus und Umsetzung"
           },
           {
             "name": "COMMENT_OBS_0",
