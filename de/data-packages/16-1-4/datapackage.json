@@ -108,7 +108,7 @@
             "constraints": {
               "enum": [
                 "(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung",
-                "Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt",
+                "Bevölkerung, für die Kriminalität, Gewalt oder Vandalismus in ihrer Wohnumgebung kein Problem darstellt",
                 ""
               ]
             },

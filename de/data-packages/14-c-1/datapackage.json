@@ -16,7 +16,7 @@
             "title": "Jahr"
           },
           {
-            "name": "treaty status and implementation",
+            "name": "ratification/accession and national implementation",
             "type": "string",
             "constraints": {
               "enum": [
@@ -25,13 +25,14 @@
                 ""
               ]
             },
-            "title": "Vertragsstatus und Umsetzung"
+            "title": "Ratifizierung/Beitritt und nationale Umsetzung"
           },
           {
             "name": "COMMENT_OBS_0",
-            "type": "number",
+            "type": "string",
             "constraints": {
               "enum": [
+                "|",
                 ""
               ]
             },
