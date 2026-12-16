@@ -2872,7 +2872,7 @@
             "title": "Jahr"
           },
           {
-            "name": "functions of government",
+            "name": "function of government",
             "type": "string",
             "constraints": {
               "enum": [
@@ -3183,7 +3183,7 @@
             "title": "Jahr"
           },
           {
-            "name": "functions of government",
+            "name": "function of government",
             "type": "string",
             "constraints": {
               "enum": [
@@ -13346,8 +13346,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Ratifizierung und Beitritt",
-                "Umsetzung",
+                "Ratifizierung/Beitritt",
+                "Nationale Umsetzung",
                 ""
               ]
             },

@@ -2872,7 +2872,7 @@
             "title": "Year"
           },
           {
-            "name": "functions of government",
+            "name": "function of government",
             "type": "string",
             "constraints": {
               "enum": [
@@ -2882,7 +2882,7 @@
                 ""
               ]
             },
-            "title": "Functions of government"
+            "title": "Function of government"
           },
           {
             "name": "COMMENT_OBS_0",
@@ -3183,7 +3183,7 @@
             "title": "Year"
           },
           {
-            "name": "functions of government",
+            "name": "function of government",
             "type": "string",
             "constraints": {
               "enum": [
@@ -3192,7 +3192,7 @@
                 ""
               ]
             },
-            "title": "Functions of government"
+            "title": "Function of government"
           },
           {
             "name": "COMMENT_OBS_0",
@@ -13346,8 +13346,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Ratification and accession",
-                "Implementation",
+                "Ratification/accession",
+                "National implementation",
                 ""
               ]
             },
