@@ -13,7 +13,8 @@ Year,timeseries,sex,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,dtp vaccination coverage at school entry,,.,,,
 2022,dtp vaccination coverage at school entry,,.,,,
 2023,dtp vaccination coverage at school entry,,,,,95.0
-2024,dtp vaccination coverage at school entry,,…,,,
+2024,dtp vaccination coverage at school entry,,,,,95.0
+2025,dtp vaccination coverage at school entry,,…,,,
 2010,measles vaccination coverage at school entry,,,,,91.5
 2011,measles vaccination coverage at school entry,,,,,92.1
 2012,measles vaccination coverage at school entry,,,,,92.4
@@ -28,7 +29,8 @@ Year,timeseries,sex,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,measles vaccination coverage at school entry,,.,,,
 2022,measles vaccination coverage at school entry,,.,,,
 2023,measles vaccination coverage at school entry,,,,,97.0
-2024,measles vaccination coverage at school entry,,…,,,
+2024,measles vaccination coverage at school entry,,,,,97.0
+2025,measles vaccination coverage at school entry,,…,,,
 2010,pneumococcal vaccination coverage at school entry,,,,,15.2
 2011,pneumococcal vaccination coverage at school entry,,,,,41.0
 2012,pneumococcal vaccination coverage at school entry,,,,,68.3
@@ -43,7 +45,8 @@ Year,timeseries,sex,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,pneumococcal vaccination coverage at school entry,,.,,,
 2022,pneumococcal vaccination coverage at school entry,,.,,,
 2023,pneumococcal vaccination coverage at school entry,,,,,83.0
-2024,pneumococcal vaccination coverage at school entry,,…,,,
+2024,pneumococcal vaccination coverage at school entry,,,,,82.0
+2025,pneumococcal vaccination coverage at school entry,,…,,,
 2010,hpv vaccination coverages among 15 years old girls and boys,female,.,,,
 2011,hpv vaccination coverages among 15 years old girls and boys,female,,,,27.2
 2012,hpv vaccination coverages among 15 years old girls and boys,female,,,,27.2
@@ -54,11 +57,12 @@ Year,timeseries,sex,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,hpv vaccination coverages among 15 years old girls and boys,female,,,,39.5
 2018,hpv vaccination coverages among 15 years old girls and boys,female,,,,42.6
 2019,hpv vaccination coverages among 15 years old girls and boys,female,,,,47.2
-2020,hpv vaccination coverages among 15 years old girls and boys,female,r,,,51.1
-2021,hpv vaccination coverages among 15 years old girls and boys,female,r,,,53.5
+2020,hpv vaccination coverages among 15 years old girls and boys,female,,,,51.1
+2021,hpv vaccination coverages among 15 years old girls and boys,female,,,,53.5
 2022,hpv vaccination coverages among 15 years old girls and boys,female,,,,54.4
 2023,hpv vaccination coverages among 15 years old girls and boys,female,r,,,54.0
 2024,hpv vaccination coverages among 15 years old girls and boys,female,,,,54.8
+2025,hpv vaccination coverages among 15 years old girls and boys,female,,,,56.0
 2010,hpv vaccination coverages among 15 years old girls and boys,male,.,,,
 2011,hpv vaccination coverages among 15 years old girls and boys,male,.,,,
 2012,hpv vaccination coverages among 15 years old girls and boys,male,.,,,
@@ -69,8 +73,9 @@ Year,timeseries,sex,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,hpv vaccination coverages among 15 years old girls and boys,male,.,,,
 2018,hpv vaccination coverages among 15 years old girls and boys,male,,,,0.9
 2019,hpv vaccination coverages among 15 years old girls and boys,male,,,,5.1
-2020,hpv vaccination coverages among 15 years old girls and boys,male,r,,,17.1
-2021,hpv vaccination coverages among 15 years old girls and boys,male,r,,,26.3
+2020,hpv vaccination coverages among 15 years old girls and boys,male,,,,17.1
+2021,hpv vaccination coverages among 15 years old girls and boys,male,,,,26.3
 2022,hpv vaccination coverages among 15 years old girls and boys,male,,,,30.8
-2023,hpv vaccination coverages among 15 years old girls and boys,male,r,,,33.6
+2023,hpv vaccination coverages among 15 years old girls and boys,male,,,,33.6
 2024,hpv vaccination coverages among 15 years old girls and boys,male,,,,36.4
+2025,hpv vaccination coverages among 15 years old girls and boys,male,,,,40.0
