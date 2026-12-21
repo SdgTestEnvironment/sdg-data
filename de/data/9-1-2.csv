@@ -1,14 +1,14 @@
 Year,Units,Verkehrsträger,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Value
 2010,Millionen Personenkilometer,,,,,Personenverkehr,1117240
 2011,Millionen Personenkilometer,,,,,Personenverkehr,1131004
-2012,Millionen Personenkilometer,,r,,,Personenverkehr,1135554
-2013,Millionen Personenkilometer,,r,,,Personenverkehr,1144475
-2014,Millionen Personenkilometer,,r,,,Personenverkehr,1163542
-2015,Millionen Personenkilometer,,r,,,Personenverkehr,1180752
-2016,Millionen Personenkilometer,,r,,,Personenverkehr,1204773
-2017,Millionen Personenkilometer,,r,|,,Personenverkehr,1155135
-2018,Millionen Personenkilometer,,r,,,Personenverkehr,1161985
-2019,Millionen Personenkilometer,,r,,,Personenverkehr,1170119
+2012,Millionen Personenkilometer,,,,,Personenverkehr,1135554
+2013,Millionen Personenkilometer,,,,,Personenverkehr,1144475
+2014,Millionen Personenkilometer,,,,,Personenverkehr,1163542
+2015,Millionen Personenkilometer,,,,,Personenverkehr,1180752
+2016,Millionen Personenkilometer,,,,,Personenverkehr,1204773
+2017,Millionen Personenkilometer,,|,,,Personenverkehr,1155135
+2018,Millionen Personenkilometer,,,,,Personenverkehr,1161985
+2019,Millionen Personenkilometer,,,,,Personenverkehr,1170119
 2020,Millionen Personenkilometer,,p,,,Personenverkehr,921937
 2021,Millionen Personenkilometer,,p,,,Personenverkehr,962305
 2022,Millionen Personenkilometer,,p,,,Personenverkehr,1068652
@@ -102,8 +102,9 @@ Year,Units,Verkehrsträger,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Valu
 2020,Millionen Tonnenkilometer,Straßenverkehr,,,,Güterverkehr,487400
 2021,Millionen Tonnenkilometer,Straßenverkehr,,,,Güterverkehr,505700
 2022,Millionen Tonnenkilometer,Straßenverkehr,,,,Güterverkehr,503100
-2023,Millionen Tonnenkilometer,Straßenverkehr,p,,,Güterverkehr,480700
+2023,Millionen Tonnenkilometer,Straßenverkehr,,,,Güterverkehr,480700
 2024,Millionen Tonnenkilometer,Straßenverkehr,p,,,Güterverkehr,474500
+2025,Millionen Tonnenkilometer,Straßenverkehr,p,,,Güterverkehr,470500
 2010,Millionen Tonnenkilometer,Eisenbahnverkehr,,,,Güterverkehr,107317
 2011,Millionen Tonnenkilometer,Eisenbahnverkehr,,,,Güterverkehr,113317
 2012,Millionen Tonnenkilometer,Eisenbahnverkehr,,,,Güterverkehr,110065
@@ -134,6 +135,7 @@ Year,Units,Verkehrsträger,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Valu
 2022,Millionen Tonnenkilometer,Binnenschifffahrt,,,,Güterverkehr,44117
 2023,Millionen Tonnenkilometer,Binnenschifffahrt,,,,Güterverkehr,41507
 2024,Millionen Tonnenkilometer,Binnenschifffahrt,,,,Güterverkehr,43443
+2025,Millionen Tonnenkilometer,Binnenschifffahrt,,,,Güterverkehr,42658
 2010,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1428
 2011,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1480
 2012,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1421
@@ -149,6 +151,7 @@ Year,Units,Verkehrsträger,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Valu
 2022,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1635
 2023,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1516
 2024,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1547
+2025,Millionen Tonnenkilometer,Luftverkehr,,,,Güterverkehr,1512
 2010,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,16259
 2011,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,15623
 2012,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,16207
@@ -164,3 +167,4 @@ Year,Units,Verkehrsträger,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Valu
 2022,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,17723
 2023,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,17317
 2024,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,18390
+2025,Millionen Tonnenkilometer,Rohrfernleitungen: Rohöl,,,,Güterverkehr,17333

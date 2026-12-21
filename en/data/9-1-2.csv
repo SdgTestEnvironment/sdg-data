@@ -1,14 +1,14 @@
 Year,Units,Mode of transport,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Value
 2010,Million passenger-kilometre,,,,,Passenger transport,1117240
 2011,Million passenger-kilometre,,,,,Passenger transport,1131004
-2012,Million passenger-kilometre,,r,,,Passenger transport,1135554
-2013,Million passenger-kilometre,,r,,,Passenger transport,1144475
-2014,Million passenger-kilometre,,r,,,Passenger transport,1163542
-2015,Million passenger-kilometre,,r,,,Passenger transport,1180752
-2016,Million passenger-kilometre,,r,,,Passenger transport,1204773
-2017,Million passenger-kilometre,,r,|,,Passenger transport,1155135
-2018,Million passenger-kilometre,,r,,,Passenger transport,1161985
-2019,Million passenger-kilometre,,r,,,Passenger transport,1170119
+2012,Million passenger-kilometre,,,,,Passenger transport,1135554
+2013,Million passenger-kilometre,,,,,Passenger transport,1144475
+2014,Million passenger-kilometre,,,,,Passenger transport,1163542
+2015,Million passenger-kilometre,,,,,Passenger transport,1180752
+2016,Million passenger-kilometre,,,,,Passenger transport,1204773
+2017,Million passenger-kilometre,,|,,,Passenger transport,1155135
+2018,Million passenger-kilometre,,,,,Passenger transport,1161985
+2019,Million passenger-kilometre,,,,,Passenger transport,1170119
 2020,Million passenger-kilometre,,p,,,Passenger transport,921937
 2021,Million passenger-kilometre,,p,,,Passenger transport,962305
 2022,Million passenger-kilometre,,p,,,Passenger transport,1068652
@@ -102,8 +102,9 @@ Year,Units,Mode of transport,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Va
 2020,Million tonne-kilometres,Road transport,,,,Freight transport,487400
 2021,Million tonne-kilometres,Road transport,,,,Freight transport,505700
 2022,Million tonne-kilometres,Road transport,,,,Freight transport,503100
-2023,Million tonne-kilometres,Road transport,p,,,Freight transport,480700
+2023,Million tonne-kilometres,Road transport,,,,Freight transport,480700
 2024,Million tonne-kilometres,Road transport,p,,,Freight transport,474500
+2025,Million tonne-kilometres,Road transport,p,,,Freight transport,470500
 2010,Million tonne-kilometres,Rail transport,,,,Freight transport,107317
 2011,Million tonne-kilometres,Rail transport,,,,Freight transport,113317
 2012,Million tonne-kilometres,Rail transport,,,,Freight transport,110065
@@ -134,6 +135,7 @@ Year,Units,Mode of transport,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Va
 2022,Million tonne-kilometres,Inland waterway transport,,,,Freight transport,44117
 2023,Million tonne-kilometres,Inland waterway transport,,,,Freight transport,41507
 2024,Million tonne-kilometres,Inland waterway transport,,,,Freight transport,43443
+2025,Million tonne-kilometres,Inland waterway transport,,,,Freight transport,42658
 2010,Million tonne-kilometres,Air transport,,,,Freight transport,1428
 2011,Million tonne-kilometres,Air transport,,,,Freight transport,1480
 2012,Million tonne-kilometres,Air transport,,,,Freight transport,1421
@@ -149,6 +151,7 @@ Year,Units,Mode of transport,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Va
 2022,Million tonne-kilometres,Air transport,,,,Freight transport,1635
 2023,Million tonne-kilometres,Air transport,,,,Freight transport,1516
 2024,Million tonne-kilometres,Air transport,,,,Freight transport,1547
+2025,Million tonne-kilometres,Air transport,,,,Freight transport,1512
 2010,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,16259
 2011,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,15623
 2012,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,16207
@@ -164,3 +167,4 @@ Year,Units,Mode of transport,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Va
 2022,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,17723
 2023,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,17317
 2024,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,18390
+2025,Million tonne-kilometres,Pipelines: crude oil,,,,Freight transport,17333

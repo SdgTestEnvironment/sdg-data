@@ -1,25 +1,100 @@
 Year,Units,Ökosystem,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Value
-2018,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Veränderung der Fläche im Vergleich zu 2015,0.72
-2021,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Veränderung der Fläche im Vergleich zu 2015,0.84
-2018,Prozent,Feuchtgebiete,,,,Veränderung der Fläche im Vergleich zu 2015,0.85
+2018,Prozent,Permanente Wasserfläche der Seen und Flüsse,r,,,Veränderung der Fläche im Vergleich zu 2015,0.84
+2021,Prozent,Permanente Wasserfläche der Seen und Flüsse,r,,,Veränderung der Fläche im Vergleich zu 2015,0.5
+2024,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Veränderung der Fläche im Vergleich zu 2015,-0.11
+2018,Prozent,Feuchtgebiete,r,,,Veränderung der Fläche im Vergleich zu 2015,0.84
 2021,Prozent,Feuchtgebiete,,,,Veränderung der Fläche im Vergleich zu 2015,1.93
-2018,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Veränderung der Fläche im Vergleich zu 2015,-1.38
-2021,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Veränderung der Fläche im Vergleich zu 2015,2.79
-2015,km²,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche,5446.0
-2018,km²,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche,5485.0
-2021,km²,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche,5491.0
-2015,km²,Feuchtgebiete,,,,Fläche,1568.0
-2018,km²,Feuchtgebiete,,,,Fläche,1581.0
-2021,km²,Feuchtgebiete,,,,Fläche,1598.0
-2015,km²,Künstliche oder erheblich veränderte große Seen,,,,Fläche,637.0
-2018,km²,Künstliche oder erheblich veränderte große Seen,,,,Fläche,628.0
-2021,km²,Künstliche oder erheblich veränderte große Seen,,,,Fläche,655.0
-2015,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche im Verhältnis zur gesamten Landfläche,1.52
-2018,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche im Verhältnis zur gesamten Landfläche,1.53
-2021,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche im Verhältnis zur gesamten Landfläche,1.54
+2024,Prozent,Feuchtgebiete,,,,Veränderung der Fläche im Vergleich zu 2015,-0.47
+2018,Prozent,Künstliche oder erheblich veränderte große Seen,r,,,Veränderung der Fläche im Vergleich zu 2015,-0.56
+2021,Prozent,Künstliche oder erheblich veränderte große Seen,r,,,Veränderung der Fläche im Vergleich zu 2015,4.14
+2024,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Veränderung der Fläche im Vergleich zu 2015,14.8
+2010,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2011,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2012,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2013,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2014,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2015,km²,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche,5150.0
+2016,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2017,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2018,km²,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche,5163.0
+2019,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2020,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2021,km²,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche,5176.0
+2022,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2023,km²,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche,
+2024,km²,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche,5144.0
+2010,km²,Feuchtgebiete,.,,,Fläche,
+2011,km²,Feuchtgebiete,.,,,Fläche,
+2012,km²,Feuchtgebiete,.,,,Fläche,
+2013,km²,Feuchtgebiete,.,,,Fläche,
+2014,km²,Feuchtgebiete,.,,,Fläche,
+2015,km²,Feuchtgebiete,r,,,Fläche,1564.0
+2016,km²,Feuchtgebiete,.,,,Fläche,
+2017,km²,Feuchtgebiete,.,,,Fläche,
+2018,km²,Feuchtgebiete,r,,,Fläche,1577.0
+2019,km²,Feuchtgebiete,.,,,Fläche,
+2020,km²,Feuchtgebiete,.,,,Fläche,
+2021,km²,Feuchtgebiete,r,,,Fläche,1594.0
+2022,km²,Feuchtgebiete,.,,,Fläche,
+2023,km²,Feuchtgebiete,.,,,Fläche,
+2024,km²,Feuchtgebiete,,,,Fläche,1556.0
+2010,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2011,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2012,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2013,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2014,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2015,km²,Künstliche oder erheblich veränderte große Seen,r,,,Fläche,902.0
+2016,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2017,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2018,km²,Künstliche oder erheblich veränderte große Seen,r,,,Fläche,897.0
+2019,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2020,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2021,km²,Künstliche oder erheblich veränderte große Seen,r,,,Fläche,940.0
+2022,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2023,km²,Künstliche oder erheblich veränderte große Seen,.,,,Fläche,
+2024,km²,Künstliche oder erheblich veränderte große Seen,,,,Fläche,1036.0
+2010,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2011,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2012,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2013,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2014,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2015,Prozent,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche im Verhältnis zur gesamten Landfläche,1.44
+2016,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2017,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2018,Prozent,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche im Verhältnis zur gesamten Landfläche,1.45
+2019,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2020,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2021,Prozent,Permanente Wasserfläche der Seen und Flüsse,r,,,Fläche im Verhältnis zur gesamten Landfläche,1.45
+2022,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2023,Prozent,Permanente Wasserfläche der Seen und Flüsse,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2024,Prozent,Permanente Wasserfläche der Seen und Flüsse,,,,Fläche im Verhältnis zur gesamten Landfläche,1.44
+2010,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2011,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2012,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2013,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2014,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
 2015,Prozent,Feuchtgebiete,,,,Fläche im Verhältnis zur gesamten Landfläche,0.44
+2016,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2017,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
 2018,Prozent,Feuchtgebiete,,,,Fläche im Verhältnis zur gesamten Landfläche,0.44
+2019,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2020,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
 2021,Prozent,Feuchtgebiete,,,,Fläche im Verhältnis zur gesamten Landfläche,0.45
-2015,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Fläche im Verhältnis zur gesamten Landfläche,0.18
-2018,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Fläche im Verhältnis zur gesamten Landfläche,0.18
-2021,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Fläche im Verhältnis zur gesamten Landfläche,0.18
+2022,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2023,Prozent,Feuchtgebiete,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2024,Prozent,Feuchtgebiete,,,,Fläche im Verhältnis zur gesamten Landfläche,0.44
+2010,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2011,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2012,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2013,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2014,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2015,Prozent,Künstliche oder erheblich veränderte große Seen,r,,,Fläche im Verhältnis zur gesamten Landfläche,0.25
+2016,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2017,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2018,Prozent,Künstliche oder erheblich veränderte große Seen,r,,,Fläche im Verhältnis zur gesamten Landfläche,0.25
+2019,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2020,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2021,Prozent,Künstliche oder erheblich veränderte große Seen,r,,,Fläche im Verhältnis zur gesamten Landfläche,0.26
+2022,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2023,Prozent,Künstliche oder erheblich veränderte große Seen,.,,,Fläche im Verhältnis zur gesamten Landfläche,
+2024,Prozent,Künstliche oder erheblich veränderte große Seen,,,,Fläche im Verhältnis zur gesamten Landfläche,0.29

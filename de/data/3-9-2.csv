@@ -2,33 +2,35 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2010,a) Akute Atemwegsinfektionen,,,,,,25.88
 2011,a) Akute Atemwegsinfektionen,,,,,,25.34
 2012,a) Akute Atemwegsinfektionen,,,,,,24.45
-2013,a) Akute Atemwegsinfektionen,,,r,,,26.38
-2014,a) Akute Atemwegsinfektionen,,,r,,,21.56
-2015,a) Akute Atemwegsinfektionen,,,r,,,26.78
-2016,a) Akute Atemwegsinfektionen,,,r,,,24.07
-2017,a) Akute Atemwegsinfektionen,,,r,,,26.3
-2018,a) Akute Atemwegsinfektionen,,,r,,,29.39
-2019,a) Akute Atemwegsinfektionen,,,r,,,25.34
-2020,a) Akute Atemwegsinfektionen,,,r,,,21.56
-2021,a) Akute Atemwegsinfektionen,,,r,,,17.62
-2022,a) Akute Atemwegsinfektionen,,,r,,,22.95
-2023,a) Akute Atemwegsinfektionen,,,r,,,25.85
+2013,a) Akute Atemwegsinfektionen,,,,,,26.38
+2014,a) Akute Atemwegsinfektionen,,,,,,21.56
+2015,a) Akute Atemwegsinfektionen,,,,,,26.78
+2016,a) Akute Atemwegsinfektionen,,,,,,24.07
+2017,a) Akute Atemwegsinfektionen,,,,,,26.3
+2018,a) Akute Atemwegsinfektionen,,,,,,29.39
+2019,a) Akute Atemwegsinfektionen,,,,,,25.34
+2020,a) Akute Atemwegsinfektionen,,,,,,21.56
+2021,a) Akute Atemwegsinfektionen,,,,,,17.62
+2022,a) Akute Atemwegsinfektionen,,,,,,22.95
+2023,a) Akute Atemwegsinfektionen,,,,,,25.85
 2024,a) Akute Atemwegsinfektionen,,,,,,29.23
-2010,b) Durchfallerkrankungen,,,r,,,3.67
+2025,a) Akute Atemwegsinfektionen,,,,,,34.42
+2010,b) Durchfallerkrankungen,,,,,,3.67
 2011,b) Durchfallerkrankungen,,,,,,5.7
 2012,b) Durchfallerkrankungen,,,,,,6.89
 2013,b) Durchfallerkrankungen,,,,,,7.11
-2014,b) Durchfallerkrankungen,,,r,,,6.36
-2015,b) Durchfallerkrankungen,,,r,,,7.05
-2016,b) Durchfallerkrankungen,,,r,,,5.78
-2017,b) Durchfallerkrankungen,,,r,,,5.46
-2018,b) Durchfallerkrankungen,,,r,,,5.12
-2019,b) Durchfallerkrankungen,,,r,,,4.29
-2020,b) Durchfallerkrankungen,,,r,,,3.73
-2021,b) Durchfallerkrankungen,,,r,,,3.4
-2022,b) Durchfallerkrankungen,,,r,,,3.8
-2023,b) Durchfallerkrankungen,,,r,,,4.01
+2014,b) Durchfallerkrankungen,,,,,,6.36
+2015,b) Durchfallerkrankungen,,,,,,7.05
+2016,b) Durchfallerkrankungen,,,,,,5.78
+2017,b) Durchfallerkrankungen,,,,,,5.46
+2018,b) Durchfallerkrankungen,,,,,,5.12
+2019,b) Durchfallerkrankungen,,,,,,4.29
+2020,b) Durchfallerkrankungen,,,,,,3.73
+2021,b) Durchfallerkrankungen,,,,,,3.4
+2022,b) Durchfallerkrankungen,,,,,,3.8
+2023,b) Durchfallerkrankungen,,,,,,4.01
 2024,b) Durchfallerkrankungen,,,,,,4.6
+2025,b) Durchfallerkrankungen,,,,,,4.93
 2010,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
 2011,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
 2012,c) Intestinale Nematodeninfektionen,,,0,,,0.0
@@ -44,6 +46,7 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
 2023,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
 2024,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
+2025,c) Intestinale Nematodeninfektionen,,,‒,,,0.0
 2010,d) Energie- und Eiweißmangelernährung,,,,,,0.3
 2011,d) Energie- und Eiweißmangelernährung,,,,,,0.29
 2012,d) Energie- und Eiweißmangelernährung,,,,,,0.26
@@ -59,23 +62,25 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,d) Energie- und Eiweißmangelernährung,,,,,,1.06
 2023,d) Energie- und Eiweißmangelernährung,,,,,,0.96
 2024,d) Energie- und Eiweißmangelernährung,,,,,,1.1
+2025,d) Energie- und Eiweißmangelernährung,,,,,,1.13
 2010,a) Akute Atemwegsinfektionen,Männlich,,,,,25.32
 2011,a) Akute Atemwegsinfektionen,Männlich,,,,,24.98
 2012,a) Akute Atemwegsinfektionen,Männlich,,,,,24.24
 2013,a) Akute Atemwegsinfektionen,Männlich,,,,,26.3
 2014,a) Akute Atemwegsinfektionen,Männlich,,,,,22.12
-2015,a) Akute Atemwegsinfektionen,Männlich,,r,,,27.26
-2016,a) Akute Atemwegsinfektionen,Männlich,,r,,,24.83
-2017,a) Akute Atemwegsinfektionen,Männlich,,r,,,26.35
-2018,a) Akute Atemwegsinfektionen,Männlich,,r,,,29.94
-2019,a) Akute Atemwegsinfektionen,Männlich,,r,,,26.43
-2020,a) Akute Atemwegsinfektionen,Männlich,,r,,,23.68
-2021,a) Akute Atemwegsinfektionen,Männlich,,r,,,19.83
-2022,a) Akute Atemwegsinfektionen,Männlich,,r,,,25.26
-2023,a) Akute Atemwegsinfektionen,Männlich,,r,,,28.03
+2015,a) Akute Atemwegsinfektionen,Männlich,,,,,27.26
+2016,a) Akute Atemwegsinfektionen,Männlich,,,,,24.83
+2017,a) Akute Atemwegsinfektionen,Männlich,,,,,26.35
+2018,a) Akute Atemwegsinfektionen,Männlich,,,,,29.94
+2019,a) Akute Atemwegsinfektionen,Männlich,,,,,26.43
+2020,a) Akute Atemwegsinfektionen,Männlich,,,,,23.68
+2021,a) Akute Atemwegsinfektionen,Männlich,,,,,19.83
+2022,a) Akute Atemwegsinfektionen,Männlich,,,,,25.26
+2023,a) Akute Atemwegsinfektionen,Männlich,,,,,28.03
 2024,a) Akute Atemwegsinfektionen,Männlich,,,,,31.56
+2025,a) Akute Atemwegsinfektionen,Männlich,,,,,36.01
 2010,b) Durchfallerkrankungen,Männlich,,,,,2.82
-2011,b) Durchfallerkrankungen,Männlich,,r,,,4.24
+2011,b) Durchfallerkrankungen,Männlich,,,,,4.24
 2012,b) Durchfallerkrankungen,Männlich,,,,,5.18
 2013,b) Durchfallerkrankungen,Männlich,,,,,5.38
 2014,b) Durchfallerkrankungen,Männlich,,,,,4.75
@@ -84,11 +89,12 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2017,b) Durchfallerkrankungen,Männlich,,,,,4.29
 2018,b) Durchfallerkrankungen,Männlich,,,,,4.02
 2019,b) Durchfallerkrankungen,Männlich,,,,,3.34
-2020,b) Durchfallerkrankungen,Männlich,,r,,,2.95
-2021,b) Durchfallerkrankungen,Männlich,,r,,,2.76
-2022,b) Durchfallerkrankungen,Männlich,,r,,,3.18
+2020,b) Durchfallerkrankungen,Männlich,,,,,2.95
+2021,b) Durchfallerkrankungen,Männlich,,,,,2.76
+2022,b) Durchfallerkrankungen,Männlich,,,,,3.18
 2023,b) Durchfallerkrankungen,Männlich,,,,,3.23
 2024,b) Durchfallerkrankungen,Männlich,,,,,3.75
+2025,b) Durchfallerkrankungen,Männlich,,,,,4.02
 2010,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
 2011,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
 2012,c) Intestinale Nematodeninfektionen,Männlich,,0,,,0.0
@@ -104,6 +110,7 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
 2023,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
 2024,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
+2025,c) Intestinale Nematodeninfektionen,Männlich,,‒,,,0.0
 2010,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.22
 2011,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.17
 2012,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.15
@@ -114,26 +121,28 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2017,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.44
 2018,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.51
 2019,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.54
-2020,d) Energie- und Eiweißmangelernährung,Männlich,,r,,,0.55
+2020,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.55
 2021,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.67
 2022,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.71
 2023,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.64
 2024,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.78
+2025,d) Energie- und Eiweißmangelernährung,Männlich,,,,,0.74
 2010,a) Akute Atemwegsinfektionen,Weiblich,,,,,26.41
 2011,a) Akute Atemwegsinfektionen,Weiblich,,,,,25.68
 2012,a) Akute Atemwegsinfektionen,Weiblich,,,,,24.64
-2013,a) Akute Atemwegsinfektionen,Weiblich,,r,,,26.47
+2013,a) Akute Atemwegsinfektionen,Weiblich,,,,,26.47
 2014,a) Akute Atemwegsinfektionen,Weiblich,,,,,21.03
-2015,a) Akute Atemwegsinfektionen,Weiblich,,r,,,26.3
-2016,a) Akute Atemwegsinfektionen,Weiblich,,r,,,23.33
-2017,a) Akute Atemwegsinfektionen,Weiblich,,r,,,26.24
-2018,a) Akute Atemwegsinfektionen,Weiblich,,r,,,28.85
-2019,a) Akute Atemwegsinfektionen,Weiblich,,r,,,24.27
-2020,a) Akute Atemwegsinfektionen,Weiblich,,r,,,19.49
-2021,a) Akute Atemwegsinfektionen,Weiblich,,r,,,15.47
-2022,a) Akute Atemwegsinfektionen,Weiblich,,r,,,20.71
-2023,a) Akute Atemwegsinfektionen,Weiblich,,r,,,23.73
+2015,a) Akute Atemwegsinfektionen,Weiblich,,,,,26.3
+2016,a) Akute Atemwegsinfektionen,Weiblich,,,,,23.33
+2017,a) Akute Atemwegsinfektionen,Weiblich,,,,,26.24
+2018,a) Akute Atemwegsinfektionen,Weiblich,,,,,28.85
+2019,a) Akute Atemwegsinfektionen,Weiblich,,,,,24.27
+2020,a) Akute Atemwegsinfektionen,Weiblich,,,,,19.49
+2021,a) Akute Atemwegsinfektionen,Weiblich,,,,,15.47
+2022,a) Akute Atemwegsinfektionen,Weiblich,,,,,20.71
+2023,a) Akute Atemwegsinfektionen,Weiblich,,,,,23.73
 2024,a) Akute Atemwegsinfektionen,Weiblich,,,,,26.96
+2025,a) Akute Atemwegsinfektionen,Weiblich,,,,,32.87
 2010,b) Durchfallerkrankungen,Weiblich,,,,,4.49
 2011,b) Durchfallerkrankungen,Weiblich,,,,,7.08
 2012,b) Durchfallerkrankungen,Weiblich,,,,,8.53
@@ -147,8 +156,9 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2020,b) Durchfallerkrankungen,Weiblich,,,,,4.5
 2021,b) Durchfallerkrankungen,Weiblich,,,,,4.03
 2022,b) Durchfallerkrankungen,Weiblich,,,,,4.41
-2023,b) Durchfallerkrankungen,Weiblich,,r,,,4.77
+2023,b) Durchfallerkrankungen,Weiblich,,,,,4.77
 2024,b) Durchfallerkrankungen,Weiblich,,,,,5.43
+2025,b) Durchfallerkrankungen,Weiblich,,,,,5.82
 2010,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
 2011,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
 2012,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
@@ -164,6 +174,7 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
 2023,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
 2024,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
+2025,c) Intestinale Nematodeninfektionen,Weiblich,,‒,,,0.0
 2010,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,0.37
 2011,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,0.4
 2012,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,0.37
@@ -179,36 +190,39 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,1.41
 2023,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,1.28
 2024,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,1.41
-2010,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.65
-2011,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,1.03
-2012,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.68
-2013,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.77
-2014,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.81
-2015,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,1.08
-2016,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.71
-2017,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.35
-2018,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.81
-2019,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.57
-2020,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,r,,,0.49
+2025,d) Energie- und Eiweißmangelernährung,Weiblich,,,,,1.49
+2010,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.65
+2011,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,1.03
+2012,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.68
+2013,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.77
+2014,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.81
+2015,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,1.08
+2016,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.71
+2017,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.35
+2018,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.81
+2019,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.57
+2020,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.49
 2021,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.31
 2022,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.47
 2023,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.68
 2024,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,0.96
-2010,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.18
-2011,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.09
+2025,a) Akute Atemwegsinfektionen,,4 Jahre und jünger,,,,32.87
+2010,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.18
+2011,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.09
 2012,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.24
-2013,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.24
-2014,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.09
-2015,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.08
+2013,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.24
+2014,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.09
+2015,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.08
 2016,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.3
-2017,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.24
-2018,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.29
-2019,b) Durchfallerkrankungen,,4 Jahre und jünger,r,,,0.13
+2017,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.24
+2018,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.29
+2019,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.13
 2020,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.08
 2021,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.26
 2022,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.29
 2023,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.47
 2024,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.13
+2025,b) Durchfallerkrankungen,,4 Jahre und jünger,,,,0.22
 2010,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
 2011,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
 2012,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
@@ -224,6 +238,7 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
 2023,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
 2024,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
+2025,c) Intestinale Nematodeninfektionen,,4 Jahre und jünger,‒,,,0.0
 2010,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,,,,0.03
 2011,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,‒,,,0.0
 2012,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,‒,,,0.0
@@ -239,3 +254,4 @@ Year,Art der Erkrankung,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMM
 2022,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,,,,0.03
 2023,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,‒,,,0.0
 2024,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,‒,,,0.0
+2025,d) Energie- und Eiweißmangelernährung,,4 Jahre und jünger,‒,,,0.0

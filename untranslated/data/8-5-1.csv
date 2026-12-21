@@ -911,6 +911,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,24 years and younger,,,,,,,,unadjusted gender pay gap,2.0
 2024,percentage,24 years and younger,,,,,,,,unadjusted gender pay gap,0.0
 2025,percentage,24 years and younger,,,,,,,,unadjusted gender pay gap,1.0
+2026,percentage,24 years and younger,,,,,,,,unadjusted gender pay gap,-1.0
 2010,percentage,25 to under 30 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,25 to under 30 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,25 to under 30 years,,,,,.,,,unadjusted gender pay gap,
@@ -927,6 +928,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,25 to under 30 years,,,,,,,,unadjusted gender pay gap,6.0
 2024,percentage,25 to under 30 years,,,,,,,,unadjusted gender pay gap,3.0
 2025,percentage,25 to under 30 years,,,,,,,,unadjusted gender pay gap,4.0
+2026,percentage,25 to under 30 years,,,,,,,,unadjusted gender pay gap,3.0
 2010,percentage,30 to under 35 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,30 to under 35 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,30 to under 35 years,,,,,.,,,unadjusted gender pay gap,
@@ -943,6 +945,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,30 to under 35 years,,,,,,,,unadjusted gender pay gap,10.0
 2024,percentage,30 to under 35 years,,,,,,,,unadjusted gender pay gap,8.0
 2025,percentage,30 to under 35 years,,,,,,,,unadjusted gender pay gap,8.0
+2026,percentage,30 to under 35 years,,,,,,,,unadjusted gender pay gap,7.0
 2010,percentage,35 to under 40 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,35 to under 40 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,35 to under 40 years,,,,,.,,,unadjusted gender pay gap,
@@ -959,6 +962,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,35 to under 40 years,,,,,,,,unadjusted gender pay gap,15.0
 2024,percentage,35 to under 40 years,,,,,,,,unadjusted gender pay gap,13.0
 2025,percentage,35 to under 40 years,,,,,,,,unadjusted gender pay gap,13.0
+2026,percentage,35 to under 40 years,,,,,,,,unadjusted gender pay gap,12.0
 2010,percentage,40 to under 45 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,40 to under 45 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,40 to under 45 years,,,,,.,,,unadjusted gender pay gap,
@@ -975,6 +979,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,40 to under 45 years,,,,,,,,unadjusted gender pay gap,18.0
 2024,percentage,40 to under 45 years,,,,,,,,unadjusted gender pay gap,16.0
 2025,percentage,40 to under 45 years,,,,,,,,unadjusted gender pay gap,16.0
+2026,percentage,40 to under 45 years,,,,,,,,unadjusted gender pay gap,15.0
 2010,percentage,45 to under 50 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,45 to under 50 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,45 to under 50 years,,,,,.,,,unadjusted gender pay gap,
@@ -991,6 +996,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,45 to under 50 years,,,,,,,,unadjusted gender pay gap,21.0
 2024,percentage,45 to under 50 years,,,,,,,,unadjusted gender pay gap,19.0
 2025,percentage,45 to under 50 years,,,,,,,,unadjusted gender pay gap,19.0
+2026,percentage,45 to under 50 years,,,,,,,,unadjusted gender pay gap,18.0
 2010,percentage,50 to under 55 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,50 to under 55 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,50 to under 55 years,,,,,.,,,unadjusted gender pay gap,
@@ -1007,6 +1013,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,50 to under 55 years,,,,,,,,unadjusted gender pay gap,24.0
 2024,percentage,50 to under 55 years,,,,,,,,unadjusted gender pay gap,22.0
 2025,percentage,50 to under 55 years,,,,,,,,unadjusted gender pay gap,22.0
+2026,percentage,50 to under 55 years,,,,,,,,unadjusted gender pay gap,20.0
 2010,percentage,55 to under 60 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,55 to under 60 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,55 to under 60 years,,,,,.,,,unadjusted gender pay gap,
@@ -1023,6 +1030,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,55 to under 60 years,,,,,,,,unadjusted gender pay gap,26.0
 2024,percentage,55 to under 60 years,,,,,,,,unadjusted gender pay gap,25.0
 2025,percentage,55 to under 60 years,,,,,,,,unadjusted gender pay gap,25.0
+2026,percentage,55 to under 60 years,,,,,,,,unadjusted gender pay gap,23.0
 2010,percentage,60 to under 65 years,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,60 to under 65 years,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,60 to under 65 years,,,,,.,,,unadjusted gender pay gap,
@@ -1039,6 +1047,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,60 to under 65 years,,,,,,,,unadjusted gender pay gap,26.0
 2024,percentage,60 to under 65 years,,,,,,,,unadjusted gender pay gap,25.0
 2025,percentage,60 to under 65 years,,,,,,,,unadjusted gender pay gap,25.0
+2026,percentage,60 to under 65 years,,,,,,,,unadjusted gender pay gap,24.0
 2010,percentage,65 years and older,,,,,.,,,unadjusted gender pay gap,
 2011,percentage,65 years and older,,,,,.,,,unadjusted gender pay gap,
 2012,percentage,65 years and older,,,,,.,,,unadjusted gender pay gap,
@@ -1055,6 +1064,7 @@ Year,Units,age group,occupation,sex,land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COM
 2023,percentage,65 years and older,,,,,,,,unadjusted gender pay gap,9.0
 2024,percentage,65 years and older,,,,,,,,unadjusted gender pay gap,7.0
 2025,percentage,65 years and older,,,,,,,,unadjusted gender pay gap,11.0
+2026,percentage,65 years and older,,,,,,,,unadjusted gender pay gap,13.0
 2010,percentage,,,,baden-württemberg,code08,,,,unadjusted gender pay gap,27.0
 2011,percentage,,,,baden-württemberg,code08,,,,unadjusted gender pay gap,27.0
 2012,percentage,,,,baden-württemberg,code08,,,,unadjusted gender pay gap,27.0

@@ -13,7 +13,8 @@ Year,Zeitreihe,Geschlecht,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,DTP-Impfquote zum Schuleintritt,,.,,,
 2022,DTP-Impfquote zum Schuleintritt,,.,,,
 2023,DTP-Impfquote zum Schuleintritt,,,,,95.0
-2024,DTP-Impfquote zum Schuleintritt,,…,,,
+2024,DTP-Impfquote zum Schuleintritt,,,,,95.0
+2025,DTP-Impfquote zum Schuleintritt,,…,,,
 2010,Masern-Impfquote zum Schuleintritt,,,,,91.5
 2011,Masern-Impfquote zum Schuleintritt,,,,,92.1
 2012,Masern-Impfquote zum Schuleintritt,,,,,92.4
@@ -28,7 +29,8 @@ Year,Zeitreihe,Geschlecht,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,Masern-Impfquote zum Schuleintritt,,.,,,
 2022,Masern-Impfquote zum Schuleintritt,,.,,,
 2023,Masern-Impfquote zum Schuleintritt,,,,,97.0
-2024,Masern-Impfquote zum Schuleintritt,,…,,,
+2024,Masern-Impfquote zum Schuleintritt,,,,,97.0
+2025,Masern-Impfquote zum Schuleintritt,,…,,,
 2010,Pneumokokken-Impfquote zum Schuleintritt,,,,,15.2
 2011,Pneumokokken-Impfquote zum Schuleintritt,,,,,41.0
 2012,Pneumokokken-Impfquote zum Schuleintritt,,,,,68.3
@@ -43,7 +45,8 @@ Year,Zeitreihe,Geschlecht,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2021,Pneumokokken-Impfquote zum Schuleintritt,,.,,,
 2022,Pneumokokken-Impfquote zum Schuleintritt,,.,,,
 2023,Pneumokokken-Impfquote zum Schuleintritt,,,,,83.0
-2024,Pneumokokken-Impfquote zum Schuleintritt,,…,,,
+2024,Pneumokokken-Impfquote zum Schuleintritt,,,,,82.0
+2025,Pneumokokken-Impfquote zum Schuleintritt,,…,,,
 2010,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,.,,,
 2011,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,27.2
 2012,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,27.2
@@ -54,11 +57,12 @@ Year,Zeitreihe,Geschlecht,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,39.5
 2018,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,42.6
 2019,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,47.2
-2020,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,r,,,51.1
-2021,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,r,,,53.5
+2020,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,51.1
+2021,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,53.5
 2022,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,54.4
 2023,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,r,,,54.0
 2024,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,54.8
+2025,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Weiblich,,,,56.0
 2010,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,.,,,
 2011,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,.,,,
 2012,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,.,,,
@@ -69,8 +73,9 @@ Year,Zeitreihe,Geschlecht,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
 2017,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,.,,,
 2018,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,0.9
 2019,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,5.1
-2020,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,r,,,17.1
-2021,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,r,,,26.3
+2020,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,17.1
+2021,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,26.3
 2022,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,30.8
-2023,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,r,,,33.6
+2023,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,33.6
 2024,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,36.4
+2025,HPV-Impfquoten bei 15-jährigen Mädchen und Jungen,Männlich,,,,40.0

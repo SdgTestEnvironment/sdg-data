@@ -1,25 +1,100 @@
 Year,Units,Ecosystem,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Value
-2018,Percentage,Lakes and rivers permanent water area,,,,Area change in comparison to 2015,0.72
-2021,Percentage,Lakes and rivers permanent water area,,,,Area change in comparison to 2015,0.84
-2018,Percentage,Wetlands area,,,,Area change in comparison to 2015,0.85
+2018,Percentage,Lakes and rivers permanent water area,r,,,Area change in comparison to 2015,0.84
+2021,Percentage,Lakes and rivers permanent water area,r,,,Area change in comparison to 2015,0.5
+2024,Percentage,Lakes and rivers permanent water area,,,,Area change in comparison to 2015,-0.11
+2018,Percentage,Wetlands area,r,,,Area change in comparison to 2015,0.84
 2021,Percentage,Wetlands area,,,,Area change in comparison to 2015,1.93
-2018,Percentage,Large artificial or heavily modified lakes,,,,Area change in comparison to 2015,-1.38
-2021,Percentage,Large artificial or heavily modified lakes,,,,Area change in comparison to 2015,2.79
-2015,km²,Lakes and rivers permanent water area,,,,Area,5446.0
-2018,km²,Lakes and rivers permanent water area,,,,Area,5485.0
-2021,km²,Lakes and rivers permanent water area,,,,Area,5491.0
-2015,km²,Wetlands area,,,,Area,1568.0
-2018,km²,Wetlands area,,,,Area,1581.0
-2021,km²,Wetlands area,,,,Area,1598.0
-2015,km²,Large artificial or heavily modified lakes,,,,Area,637.0
-2018,km²,Large artificial or heavily modified lakes,,,,Area,628.0
-2021,km²,Large artificial or heavily modified lakes,,,,Area,655.0
-2015,Percentage,Lakes and rivers permanent water area,,,,Area as a proportion of total land area,1.52
-2018,Percentage,Lakes and rivers permanent water area,,,,Area as a proportion of total land area,1.53
-2021,Percentage,Lakes and rivers permanent water area,,,,Area as a proportion of total land area,1.54
+2024,Percentage,Wetlands area,,,,Area change in comparison to 2015,-0.47
+2018,Percentage,Large artificial or heavily modified lakes,r,,,Area change in comparison to 2015,-0.56
+2021,Percentage,Large artificial or heavily modified lakes,r,,,Area change in comparison to 2015,4.14
+2024,Percentage,Large artificial or heavily modified lakes,,,,Area change in comparison to 2015,14.8
+2010,km²,Lakes and rivers permanent water area,.,,,Area,
+2011,km²,Lakes and rivers permanent water area,.,,,Area,
+2012,km²,Lakes and rivers permanent water area,.,,,Area,
+2013,km²,Lakes and rivers permanent water area,.,,,Area,
+2014,km²,Lakes and rivers permanent water area,.,,,Area,
+2015,km²,Lakes and rivers permanent water area,r,,,Area,5150.0
+2016,km²,Lakes and rivers permanent water area,.,,,Area,
+2017,km²,Lakes and rivers permanent water area,.,,,Area,
+2018,km²,Lakes and rivers permanent water area,r,,,Area,5163.0
+2019,km²,Lakes and rivers permanent water area,.,,,Area,
+2020,km²,Lakes and rivers permanent water area,.,,,Area,
+2021,km²,Lakes and rivers permanent water area,r,,,Area,5176.0
+2022,km²,Lakes and rivers permanent water area,.,,,Area,
+2023,km²,Lakes and rivers permanent water area,.,,,Area,
+2024,km²,Lakes and rivers permanent water area,,,,Area,5144.0
+2010,km²,Wetlands area,.,,,Area,
+2011,km²,Wetlands area,.,,,Area,
+2012,km²,Wetlands area,.,,,Area,
+2013,km²,Wetlands area,.,,,Area,
+2014,km²,Wetlands area,.,,,Area,
+2015,km²,Wetlands area,r,,,Area,1564.0
+2016,km²,Wetlands area,.,,,Area,
+2017,km²,Wetlands area,.,,,Area,
+2018,km²,Wetlands area,r,,,Area,1577.0
+2019,km²,Wetlands area,.,,,Area,
+2020,km²,Wetlands area,.,,,Area,
+2021,km²,Wetlands area,r,,,Area,1594.0
+2022,km²,Wetlands area,.,,,Area,
+2023,km²,Wetlands area,.,,,Area,
+2024,km²,Wetlands area,,,,Area,1556.0
+2010,km²,Large artificial or heavily modified lakes,.,,,Area,
+2011,km²,Large artificial or heavily modified lakes,.,,,Area,
+2012,km²,Large artificial or heavily modified lakes,.,,,Area,
+2013,km²,Large artificial or heavily modified lakes,.,,,Area,
+2014,km²,Large artificial or heavily modified lakes,.,,,Area,
+2015,km²,Large artificial or heavily modified lakes,r,,,Area,902.0
+2016,km²,Large artificial or heavily modified lakes,.,,,Area,
+2017,km²,Large artificial or heavily modified lakes,.,,,Area,
+2018,km²,Large artificial or heavily modified lakes,r,,,Area,897.0
+2019,km²,Large artificial or heavily modified lakes,.,,,Area,
+2020,km²,Large artificial or heavily modified lakes,.,,,Area,
+2021,km²,Large artificial or heavily modified lakes,r,,,Area,940.0
+2022,km²,Large artificial or heavily modified lakes,.,,,Area,
+2023,km²,Large artificial or heavily modified lakes,.,,,Area,
+2024,km²,Large artificial or heavily modified lakes,,,,Area,1036.0
+2010,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2011,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2012,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2013,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2014,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2015,Percentage,Lakes and rivers permanent water area,r,,,Area as a proportion of total land area,1.44
+2016,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2017,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2018,Percentage,Lakes and rivers permanent water area,r,,,Area as a proportion of total land area,1.45
+2019,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2020,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2021,Percentage,Lakes and rivers permanent water area,r,,,Area as a proportion of total land area,1.45
+2022,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2023,Percentage,Lakes and rivers permanent water area,.,,,Area as a proportion of total land area,
+2024,Percentage,Lakes and rivers permanent water area,,,,Area as a proportion of total land area,1.44
+2010,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2011,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2012,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2013,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2014,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
 2015,Percentage,Wetlands area,,,,Area as a proportion of total land area,0.44
+2016,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2017,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
 2018,Percentage,Wetlands area,,,,Area as a proportion of total land area,0.44
+2019,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2020,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
 2021,Percentage,Wetlands area,,,,Area as a proportion of total land area,0.45
-2015,Percentage,Large artificial or heavily modified lakes,,,,Area as a proportion of total land area,0.18
-2018,Percentage,Large artificial or heavily modified lakes,,,,Area as a proportion of total land area,0.18
-2021,Percentage,Large artificial or heavily modified lakes,,,,Area as a proportion of total land area,0.18
+2022,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2023,Percentage,Wetlands area,.,,,Area as a proportion of total land area,
+2024,Percentage,Wetlands area,,,,Area as a proportion of total land area,0.44
+2010,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2011,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2012,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2013,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2014,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2015,Percentage,Large artificial or heavily modified lakes,r,,,Area as a proportion of total land area,0.25
+2016,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2017,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2018,Percentage,Large artificial or heavily modified lakes,r,,,Area as a proportion of total land area,0.25
+2019,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2020,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2021,Percentage,Large artificial or heavily modified lakes,r,,,Area as a proportion of total land area,0.26
+2022,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2023,Percentage,Large artificial or heavily modified lakes,.,,,Area as a proportion of total land area,
+2024,Percentage,Large artificial or heavily modified lakes,,,,Area as a proportion of total land area,0.29
